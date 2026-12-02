@@ -2,6 +2,20 @@
 
 FakeCheck is a multi-pipeline AI-generated and manipulated content detection platform with a Neo-Brutalist single-file frontend (`frontend/index.html`) served by a FastAPI inference backend (`backend/app/main.py`).
 
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+
+## Project at a glance
+
+| Pipeline | Input | Purpose |
+| --- | --- | --- |
+| Fakeddit | Image + text | Misinformation classification |
+| SNLI-VE | Image + textual hypothesis | Visual entailment |
+| FaceForensics++ | Video frames | Manipulation detection |
+
+This is a collaborative academic project. The [original team repository](https://github.com/hriday-thakur/FakeCheck) and commit history provide attribution. The models address distinct tasks; their evaluation metrics are not interchangeable.
+
+Explore [training notebooks](notebooks/), [model assets](models/), [backend](backend/) and [frontend](frontend/).
+
 ## Screenshots / Application Preview
 
 ![Fakeddit Analysis Preview](documentation/screenshots/fakeddit-result.png)
